@@ -18,6 +18,7 @@
       id: HARNESS_ID,
       available: Boolean(detectResult && detectResult.available),
     };
+    if (entry.available) entry.reportsUsage = true;
     if (!entry.available) {
       if (detectResult && detectResult.reason) entry.reason = String(detectResult.reason);
       if (detectResult && detectResult.message) entry.message = String(detectResult.message).slice(0, 200);

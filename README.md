@@ -8,6 +8,7 @@ A Cyndy execution engine (`harnesses`) plugin that bridges your locally installe
 - Supports streaming text & reasoning chunks, tool call lifecycle updates, permission confirmation bridging, session load/resume, mode switching, model & thinking-level switching, and MCP server forwarding
 - Automatic discovery of local ZCode installation (`zcode.cjs`), built-in/personal provider config, and standalone Node.js runtime
 - Light/Dark adaptive settings page with live status detection and CLI login guidance
+- **Account usage reporting** (`reportsUsage`): reads the ZCode coding-plan quota so Cindy can show remaining allowance per plan/model bucket. Credentials stay local — the plugin decrypts `~/.zcode/v2/credentials.json` with the key stored in the OS keychain and queries `zcode-plan/billing/balance` with the ZCode JWT plus the desktop device id (`X-Device-Mid`).
 
 ## Requirements
 
