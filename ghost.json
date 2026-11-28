@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 3,
+  "id": "zcode-acp",
+  "name": "ZCode",
+  "description": "Run Cindy tasks with the local ZCode CLI (app-server bridged to ACP).",
+  "whenToUse": "Use when running Cindy tasks with ZCode through the local ZCode CLI.",
+  "version": "0.1.0",
+  "minCindyVersion": "0.1.148",
+  "icon": "assets/icon.png",
+  "locales": {
+    "en": "locales/en.json",
+    "zh-CN": "locales/zh-CN.json"
+  },
+  "entry": "main.js",
+  "launch": "resident",
+  "settingsHtml": "settings.html",
+  "node": {
+    "entry": "node/worker.cjs",
+    "protocol": "json-rpc-stdio",
+    "lifecycle": "on-demand",
+    "idleTimeoutSeconds": 30,
+    "entries": [
+      "node/zcode-acp.cjs"
+    ]
+  },
+  "harnesses": [
+    {
+      "id": "zcode",
+      "name": "ZCode",
+      "description": "Runs tasks with the ZCode CLI (app-server bridged to ACP) installed on this computer.",
+      "protocol": "acp",
+      "entry": "node/zcode-acp.cjs",
+      "locales": {
+        "zh-CN": {
+          "name": "ZCode",
+          "description": "使用本机安装的 ZCode CLI（通过 app-server 桥接为 ACP）运行任务。"
+        }
+      }
+    }
+  ]
+}

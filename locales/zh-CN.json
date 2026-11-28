@@ -1,0 +1,5 @@
+{
+  "name": "ZCode",
+  "description": "把本机安装的 ZCode CLI（经 app-server 桥接为 ACP）作为执行引擎，在 Cindy 里运行任务。",
+  "whenToUse": "使用本机 ZCode 命令行运行 Cindy 任务时使用。"
+}

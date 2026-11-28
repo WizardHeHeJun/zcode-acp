@@ -1,0 +1,5 @@
+{
+  "name": "ZCode",
+  "description": "Run Cindy tasks with the local ZCode CLI (app-server bridged to ACP).",
+  "whenToUse": "Use when running Cindy tasks with ZCode through the local ZCode CLI."
+}
